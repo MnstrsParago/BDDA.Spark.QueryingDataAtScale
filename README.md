@@ -10,7 +10,7 @@ Explored Spark SQL on about 3 million NYC Yellow Taxi trips (January 2024): filt
 - **Data quality:** 38,341 trips with fare <= 0, 171,627 with 0 or missing passengers, 18 with a pickup date outside January 2024.
 - **Busiest hour:** 6 PM (212,788 trips). **Top pickup zone:** JFK Airport (145,240 trips).
 - **Partitions:** the original 8 partitions were the fastest; repartition(2) and repartition(16) were slower because of the extra shuffle.
-- **CSV vs Parquet:** Parquet was about 5 times smaller (59 MB vs 311 MB) and about 12 times faster for `avg(total_amount)` (0.21 s vs 2.54 s).
+- **CSV vs Parquet:** Parquet was about 5 times smaller (59 MB vs 311 MB) and about 8 times faster for `avg(total_amount)` (0.49 s vs 3.72 s).
 
 ## Tech
 
